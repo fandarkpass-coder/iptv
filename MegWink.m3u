@@ -1,0 +1,181 @@
+#EXTM3U url-tvg="https://iptvx.one/EPG"
+#EXTINF:-1 , НТВ HD
+#EXTGRP:Федеральные HD
+https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 ,Известия HD
+#EXTGRP:Федеральные HD
+http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
+#EXTINF:-1 ,Звезда HD
+#EXTGRP:Федеральные HD
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+#EXTINF:-1 ,Мир HD
+#EXTGRP:Федеральные HD
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1 ,Мир 24 HD
+#EXTGRP:Федеральные HD
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="48" ,Матч! ТВ HD
+#EXTGRP:Федеральные HD
+https://bl.video.matchtv.ru/media/playlist/free_d46d0cf1712c0542ec7fd4f0808f600a_hd/17_89756005/1080/e6bef86de8a133cd7b27deb040758a00/4796141934.m3u8
+#EXTINF:-1 ,Кино ТВ
+#EXTGRP:Киноканалы
+http://vod.tuva.ru/kinotv/index.m3u8
+#EXTINF:-1 ,Русский роман
+#EXTGRP:Киноканалы
+http://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 ,Еврокино
+#EXTGRP:Киноканалы
+http://vod.tuva.ru/eurokino/index.m3u8
+#EXTINF:-1 ,Наука 2.0
+#EXTGRP:Киноканалы
+http://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1 ,Моя планета
+#EXTGRP:Киноканалы
+http://vod.tuva.ru/myplanet/index.m3u8
+#EXTINF:-1 , Настоящее страшное ТВ
+#EXTGRP:Киноканалы
+http://vod.tuva.ru/nst/index.m3u8
+#EXTINF:-1 ,НТВ Хит
+#EXTGRP:Киноканалы
+https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
+#EXTINF:-1,НТВ Право
+#EXTGRP:Киноканалы
+https://cdn.ntv.ru/th_pravo/tracks-v1a1/playlist.m3u8
+#EXTINF:-1,НТВ Сериал
+#EXTGRP:Киноканалы
+https://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 ,НТВ Стиль
+#EXTGRP:Киноканалы
+https://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-shift="-6",Первый канал
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_1TV_CHITA/variant.m3u8?version=2
+#EXTINF:-1 tvg-shift="-6",Россия 1
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA1_ZK/variant.m3u8?version=2
+#EXTINF:-1 tvg-id="3",Матч! ТВ
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_MATCHTV_ZK/variant.m3u8?version=2
+#EXTINF:-1 tvg-shift="-6",НТВ
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R03_NTV_CHITA/variant.m3u8?offset=-3600&utcstart=1619020800&version=2
+#EXTINF:-1 tvg-shift="-6",Пятый канал
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R02_5TV_CHITA/variant.m3u8?offset=-3600&utcstart=1619020800&version=2
+#EXTINF:-1  tvg-shift="-6",Россия К
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIAK_ZK/variant.m3u8?version=2&offset=-3600
+#EXTINF:-1 tvg-id="7",Россия 24
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_CHITA/variant.m3u8?utcstart=1611567676.00&version=2
+#EXTINF:-1 tvg-shift="-6",Карусель
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL_CHITA/variant.m3u8?offset=-3600&utcstart=1620766800&version=2
+#EXTINF:-1 tvg-shift="-6",ОТР
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_OTR_ZK/variant.m3u8?version=2&offset=-3600
+#EXTINF:-1  tvg-shift="-6",ТВ Центр
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R04_TVC_CHITA/variant.m3u8?offset=-3600&utcstart=1620766800&version=2
+#EXTINF:-1 tvg-shift="-6",Рен ТВ
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R02_RENTV_CHITA/variant.m3u8?offset=-3600&utcstart=1619020800&version=2
+#EXTINF:-1 tvg-shift="-6",Спас
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_SPAS_ZK/variant.m3u8?version=2&offset=-3600
+#EXTINF:-1 tvg-shift="-6",СТС
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R02_STS_CHITA/variant.m3u8?version=2&offset=-3600
+#EXTINF:-1 tvg-shift="-6",Домашний
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_DOMASHN_ZK/variant.m3u8?offset=-3600&utcstart=1620766800&version=2
+#EXTINF:-1 tvg-shift="-6",ТВ3
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_TV3_CHITA/variant.m3u8?offset=-3600&utcstart=1619020800&version=2
+#EXTINF:-1 tvg-shift="-6",Пятница!
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY_CHITA/variant.m3u8?version=2&offset=-3600
+#EXTINF:-1 tvg-shift="-6",Звезда
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA_CHITA/variant.m3u8?offset=-3600&utcstart=1619020800&version=2
+#EXTINF:-1 tvg-shift="-6",Мир
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R02_MIR_CHITA/variant.m3u8?offset=-3600&utcstart=1611565200&version=2
+#EXTINF:-1 tvg-shift="-6",ТНТ
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_TNT_CHITA/variant.m3u8?version=2&offset=-3600
+#EXTINF:-1 tvg-shift="-6",Муз ТВ
+#EXTGRP:Цифровые
+http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R04_MUZTV_CHITA/variant.m3u8?offset=-3600&utcstart=1611565200&version=2
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",2x2
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",Домашний
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",Звезда
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_7/variant.m3u8
+#EXTINF:-1 tvg-id="143" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",Солнце
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",Карусель
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",Мир
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",Муз ТВ
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",НТВ
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-6",Первый канал
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_6/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",Пятница!
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",Пятый канал
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",Рен ТВ
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-6",Россия 1
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",Россия К
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",СТС
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  ,СТС love
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
+#EXTINF:-1 tvg-id="474" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",Суббота!
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",ТВ3
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",ТВ Центр
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",ТНТ
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",ТНТ4
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7",Че
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ_7/variant.m3u8
+#EXTINF:-1 tvg-id="185" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-shift="-7" ,Ю
+#EXTGRP:Интерактивные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  tvg-id="1obl-blagoveschensk" ,Амурское областное телевидение
+#EXTGRP:Интерактивные
+https://s84942.cdn.ngenix.net/hls/CH_R28_OTT_DV_BLAG_AOT/variant.m3u8
