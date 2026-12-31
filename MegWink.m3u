@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://iptvx.one/EPG"
+#EXTM3U url-tvg="http://epg.one/epg2.xml.gz"
 #EXTINF:-1 , НТВ HD
 #EXTGRP:Федеральные HD
 https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/playlist.m3u8
