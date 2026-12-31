@@ -32,7 +32,7 @@ http://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1 ,Моя планета
 #EXTGRP:Киноканалы
 http://vod.tuva.ru/myplanet/index.m3u8
-#EXTINF:-1 , Настоящее страшное ТВ
+#EXTINF:-1 , НСТ
 #EXTGRP:Киноканалы
 http://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 ,НТВ Хит
@@ -53,7 +53,7 @@ http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_1TV_CHITA/variant.m3u8?vers
 #EXTINF:-1 tvg-shift="-6",Россия 1
 #EXTGRP:Цифровые
 http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA1_ZK/variant.m3u8?version=2
-#EXTINF:-1 tvg-id="3",Матч! ТВ
+#EXTINF:-1 tvg-id="3",Матч!
 #EXTGRP:Цифровые
 http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_MATCHTV_ZK/variant.m3u8?version=2
 #EXTINF:-1 tvg-shift="-6",НТВ
@@ -65,7 +65,7 @@ http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R02_5TV_CHITA/variant.m3u8?offs
 #EXTINF:-1  tvg-shift="-6",Россия К
 #EXTGRP:Цифровые
 http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIAK_ZK/variant.m3u8?version=2&offset=-3600
-#EXTINF:-1 tvg-id="7",Россия 24
+#EXTINF:-1 tvg-id="7",Россия24
 #EXTGRP:Цифровые
 http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_CHITA/variant.m3u8?utcstart=1611567676.00&version=2
 #EXTINF:-1 tvg-shift="-6",Карусель
